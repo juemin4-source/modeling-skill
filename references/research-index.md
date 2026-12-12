@@ -3,3 +3,5 @@
 - [拓扑扩展](topology-expansion.md) / [S28 多边域](s28-pattern-based-quadrangulation.md)：整数边界与补片研究。
 - [拓扑语法](topology-grammar-research.md) / [对偶条带](dual-chord-research.md)：独立组合实验。
 - 外部项目审查：[构造](upstream-quad-retopology-audit-01.md)、[诊断](upstream-quad-retopology-audit-02.md)、[优化](upstream-quad-retopology-audit-03.md)、[人体测绘](upstream-quad-retopology-audit-04.md)。上游未直接执行或引入；不把审查当作完整复验。
+
+- [角色服装建模研究队列](clothing-research.md)：裁片、服装拓扑、褶皱、厚度与动画；首轮来源筛选，未验证。
