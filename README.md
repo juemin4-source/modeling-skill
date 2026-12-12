@@ -13,6 +13,8 @@ git clone https://github.com/juemin4-source/modeling-skill.git .agents/skills/mo
 
 本地未发布补充：[F02 宽发束截面](references/hair-clumps.md) · [F03–F04 发束分叉和软感](references/hair-branching.md)。仅为局部实验，不代表整头或动画验收。
 
+[F05 风格化角色实操](references/stylized-face.md)：例如“内眼角看着不对，保持眼型，先区分眼影、睑线和虹膜遮挡，再按正面与斜面对照修复”。
+
 ```
 node scripts/mesh_check.js --selftest
 node scripts/mesh_check.js mesh.json

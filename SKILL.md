@@ -1,6 +1,6 @@
 ---
 name: modeling-skill
-description: Construct, modify, retopologize, diagnose and validate editable polygonal 3D models, especially game characters, stylized anatomy, hard-surface assets, subdivision meshes, edge flow, and rig-ready geometry. Use for actual mesh modeling, topology planning, local repairs, model review, reference-based proportions and deformation preparation in Blender or equivalent tools.
+description: Construct, modify, retopologize, diagnose and validate editable polygonal 3D models, especially game characters, stylized anatomy, hard-surface assets, subdivision meshes, edge flow, and rig-ready geometry. Use for actual mesh modeling, topology planning, local repairs, model review, reference-based proportions, stylized facial UV layout, eyelash and eye makeup shading, geometry vs. texture diagnosis and deformation preparation in Blender or equivalent tools.
 ---
 # 专业多边形建模
 
@@ -17,6 +17,8 @@ description: Construct, modify, retopologize, diagnose and validate editable pol
 | 重拓扑 | RETOPO；[topology-patterns.md](references/topology-patterns.md) T042 及必要边流模式 |
 | 只读诊断 | REVIEW；[diagnostics.md](references/diagnostics.md)；运行基础检查器 |
 | 动画准备 | DEFORM；[principles.md](references/principles.md) E040–E047；[field-notes.md](references/field-notes.md) |
+
+风格化角色遇到脸颊起伏、五官偏位、脸部 UV、眼妆或睫毛问题时，按 [F05 分层诊断与试色](references/stylized-face.md) 选择对照。先分清几何、贴图与光影；只调妆面或线条时不要顺带重塑眼型。
 
 发束专题按需读：[F02 宽发束截面](references/hair-clumps.md)；[F03–F04 连体分叉、细分缩尖与软感诊断](references/hair-branching.md)。
 
