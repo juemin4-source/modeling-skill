@@ -1,5 +1,7 @@
 # 二次元服装造型语法 01（研究候选）
 
+> 研究方向修订：本文件记录候选几何实现手段，不是服装研究的主目标。主线见 [原画设计意图还原](concept-art-fidelity.md)。周期裙摆实验未测试原画还原能力。
+
 ## 来源
 G13 [AREA Japan: 第3回 詳細なモデリング・しわの作成](https://area.autodesk.jp/column/tutorial/celllook-character-modeling/03-detailed-modeling/)：读取正文，服装厚度、细分、斜切网格形成山谷、线与渲染复核；作者建议参考作画动画和插画，未观看视频。
 G14 [CGWORLD: ワンダンス 衣装制作](https://cgworld.jp/article/animecg136-wandance02.html)：读取服装制作、隐藏支撑、夸张裁片、模拟与法线处理段落。两文为实践证据，不是普适技术标准。
