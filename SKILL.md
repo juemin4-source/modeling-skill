@@ -17,9 +17,12 @@ description: Plan, construct, inspect, and revise polygonal 3D models in Blender
 ## 已有高模 / 扫描 / AI 生模的重拓扑
 保留源网格、材质及 UV；先声明静态或变形用途、目标三角面预算及需要保护的特征，再决定自动重网格、人工语义布线或混合方法。自动结果须检查边流、边界和形体误差；重建 UV 后按需要从源网格烘焙纹理，检查投射、接缝与目标引擎。不要把全四边面或低面数当作交付通过。见 S24 / T042。
 
+## 手部与其他有分支的变形部件
+先观察中立及目标姿态参考，标记腕口、指节、指根、掌背及拇指主环线，再定接口边数；先建立可确认的环带与易连接区域，暂留虎口、指蹼等难点，等边流和边界明确再接。保留掌部体积与错落指根，手背与掌面按不同变形任务规划。按关节外侧拉伸与内侧压缩分配几何；局部支撑与贯穿环线分别比较。冻结点序前验证典型姿态、指蹼牵拉、权重及独立甲片跟随；未试弯不得标记动画就绪。见 S25 / T043 / F01。
+
 ## 按需查阅
-- [principles.md](references/principles.md)：E001–E039 通用经验及适用条件。
-- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角、局部斜面切割、多边形到圆形过渡、重复单元、菱形滚花、独立贴附网格、渐隐凸脊、周期曲面映射及特征约束重拓扑模式、边界条件与验证要求。
+- [principles.md](references/principles.md)：E001–E041 通用经验及适用条件。
+- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角、局部斜面切割、多边形到圆形过渡、重复单元、菱形滚花、独立贴附网格、渐隐凸脊、周期曲面映射、特征约束重拓扑及手部局部变形区模式、边界条件与验证要求。
 - [diagnostics.md](references/diagnostics.md)：症状到原因的诊断路径。
 - [field-notes.md](references/field-notes.md)：角色建模实践案例；不是普适人体规范。
 - [sources.md](references/sources.md)：已读来源、验证状态与维护记录。
