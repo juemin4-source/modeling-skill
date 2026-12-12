@@ -5,6 +5,8 @@
 ## 阶段审查
 [知识地图与调用契约](references/knowledge-map.md) · [第一阶段审查及验证队列](references/phase-1-audit.md)。本版本是知识架构审查，不是已验证的生产模板库或诊断器。可用 `python scripts/audit_indices.py` 检查遗留 JSON 索引（不代表网格合法性）。
 
+[拓扑模式扩展研究队列](references/topology-expansion.md)：补片、极点编辑、组合布局及新资料入口；不计入已登记的 T 编号。
+
 ## 使用
 将整个 `modeling-skill` 目录放入目标 Codex 项目的 `.agents/skills/` 目录（或安装到当前 Codex 支持的个人 Skill 目录），按需调用 `$modeling-skill`。实际加载方式以当前客户端为准。
 
