@@ -29,9 +29,10 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S23 | [Modeling a Revolver Cylinder](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/classic-shape.html) | 正文与五阶段原图已读；仅提取通用曲面映射，独立装饰带检查已运行 |
 | S24 | [How to retopologize 3D scans into low poly game assets](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/retopologize-3d-scans.html) / [Sketchfab 原址](https://sketchfab.com/blogs/community/retopologise-3d-scans-low-poly-game-assets/) | 节选直接读取，完整正文经搜索索引取得主要段落；直接访问失败，原图未检查；独立采样实验已运行 |
 | S25 | [Modeling a Human Hand](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-hand.html) | 正文与四张图已读；F01 对照及独立弯管采样实验已运行；真实手部网格与蒙皮未测 |
+| S26 | [Modeling a Human Foot](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-foot.html) | 正文、主环带及最终拓扑原图已读；解剖及极点图未取得；抽象极点区域对照已运行；真实足部未测 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
-下一篇：[Modeling a Human Foot](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-foot.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+下一篇（按当前专题选定）：[Modeling with Animation in Mind](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/modeling-for-animation.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
 作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
 
