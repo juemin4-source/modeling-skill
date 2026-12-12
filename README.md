@@ -1,6 +1,6 @@
 # modeling-skill
 
-持续积累的 AI 建模专业经验 Skill。当前 v0.2.0，已研究 Topology Guides 全部二十七篇根目录文章（按本项目阅读顺序），含 47 条经验、45 个候选拓扑模式及角色建模实践摘要。尚未执行 Blender 对照测试。
+持续积累的 AI 建模专业经验 Skill。当前 v0.2.1，已研究 Topology Guides 全部二十七篇根目录文章（按本项目阅读顺序），另已开始 S28 四边面补片论文研究；含 47 条经验、45 个候选拓扑模式及角色建模实践摘要。尚未执行 Blender 对照测试。
 
 ## 阶段审查
 [知识地图与调用契约](references/knowledge-map.md) · [第一阶段审查及验证队列](references/phase-1-audit.md)。本版本是知识架构审查，不是已验证的生产模板库或诊断器。可用 `python scripts/audit_indices.py` 检查遗留 JSON 索引（不代表网格合法性）。

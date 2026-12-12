@@ -31,6 +31,7 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S25 | [Modeling a Human Hand](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-hand.html) | 正文与四张图已读；F01 对照及独立弯管采样实验已运行；真实手部网格与蒙皮未测 |
 | S26 | [Modeling a Human Foot](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-foot.html) | 正文、主环带及最终拓扑原图已读；解剖及极点图未取得；抽象极点区域对照已运行；真实足部未测 |
 | S27 | [Modeling with Animation in Mind](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/modeling-for-animation.html) | 正文、分支环带图及弯曲 GIF 检索静帧已读；其他四图及完整 GIF 未核验；解析单面对照已运行，真实蒙皮待测 |
+| S28 | [Pattern-Based Quadrangulation for N-Sided Patches](https://igl.ethz.ch/projects/patch-quad/pattern-based-quadrangulation.pdf) | 论文正文及关键图已读；独立三边域 pattern 0 组合实验；原代码与几何求值未验证；见 [S28 研究笔记](s28-pattern-based-quadrangulation.md) |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
 首轮阅读完成：原站 master 根目录排除首页与404的27篇文章均已纳入 S01–S27。第一阶段知识架构审查见 [phase-1-audit.md](phase-1-audit.md)，后续按验证队列推进；未声称附属页面、站外引用或全部图像均已覆盖。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
