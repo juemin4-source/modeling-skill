@@ -1,4 +1,6 @@
-# 拓扑模式（候选，未实现）
+# 拓扑模式与实验（候选）
+
+T 编号包括连接模式、构造策略、研究实验；主分类及调用条件见 [knowledge-map.md](knowledge-map.md)。已有显式试件不等于生产实现。
 
 原始图：[控制网格](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/assets/img/163679954765_0.png)；[细分结果](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/assets/img/163679954765_1.png)。图示为面列数变化，不要把列数与顶点数混同。
 
