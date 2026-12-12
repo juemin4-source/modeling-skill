@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.7 — 2026-12-12
+- 阅读 S11 Cutting Circular Holes in Curved Surfaces 正文及原图；新增 E026、T021。
+- 将 S10 平面开孔样例独立投射至解析圆柱，验证控制点的母体与投影孔径约束，并对照展开面圆形。未执行 Blender Shrinkwrap 或细分测试。
+- 增加投影孔形、投射歧义、母体保形和最终细分诊断候选。
+
 ## v0.1.6 — 2026-12-12
 - 阅读 S10 Adding holes to a flat surface 原图；新增 E025、T019–T020。
 - 两种平面八边开孔样例通过二维面积、面凸性、边邻接及边界环检查；细分与曲面应用待测。
