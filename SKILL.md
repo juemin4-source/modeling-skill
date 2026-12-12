@@ -14,9 +14,12 @@ description: Plan, construct, inspect, and revise polygonal 3D models in Blender
 5. 检查实际几何与视觉结果：底模线框、细分后灰模、必要的高反差反射、多视图；涉及动画则增加变形测试。未执行的检查不能标记为通过。
 6. 先定位错误类别（形体、连接关系、点位、细分/法线、装配或变形），再局部修改。对比前后结果；若退化则撤回或重做。
 
+## 已有高模 / 扫描 / AI 生模的重拓扑
+保留源网格、材质及 UV；先声明静态或变形用途、目标三角面预算及需要保护的特征，再决定自动重网格、人工语义布线或混合方法。自动结果须检查边流、边界和形体误差；重建 UV 后按需要从源网格烘焙纹理，检查投射、接缝与目标引擎。不要把全四边面或低面数当作交付通过。见 S24 / T042。
+
 ## 按需查阅
-- [principles.md](references/principles.md)：E001–E038 通用经验及适用条件。
-- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角、局部斜面切割、多边形到圆形过渡、重复单元、菱形滚花、独立贴附网格、渐隐凸脊及周期曲面映射模式、边界条件与验证要求。
+- [principles.md](references/principles.md)：E001–E039 通用经验及适用条件。
+- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角、局部斜面切割、多边形到圆形过渡、重复单元、菱形滚花、独立贴附网格、渐隐凸脊、周期曲面映射及特征约束重拓扑模式、边界条件与验证要求。
 - [diagnostics.md](references/diagnostics.md)：症状到原因的诊断路径。
 - [field-notes.md](references/field-notes.md)：角色建模实践案例；不是普适人体规范。
 - [sources.md](references/sources.md)：已读来源、验证状态与维护记录。
