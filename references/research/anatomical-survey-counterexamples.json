@@ -1,0 +1,112 @@
+{
+  "description": "Independent analytic synthetic tests, not upstream execution or actual anatomical mesh. Equal-weight error samples; cylinder axis straight, fixed circumferential segmentation, no animation or subdivision.",
+  "global_error": [
+    {
+      "affected_percent": 1,
+      "depth_error_mm": 2,
+      "p95": 0,
+      "p99": 0.020000000000436557,
+      "max": 2,
+      "rms": 0.2
+    },
+    {
+      "affected_percent": 3,
+      "depth_error_mm": 2,
+      "p95": 0,
+      "p99": 2,
+      "max": 2,
+      "rms": 0.34641016151377546
+    },
+    {
+      "affected_percent": 5,
+      "depth_error_mm": 2,
+      "p95": 0.09999999999854481,
+      "p99": 2,
+      "max": 2,
+      "rms": 0.4472135954999579
+    },
+    {
+      "affected_percent": 10,
+      "depth_error_mm": 2,
+      "p95": 2,
+      "p99": 2,
+      "max": 2,
+      "rms": 0.6324555320336759
+    }
+  ],
+  "detail_retention": [
+    {
+      "missing_percent": 0,
+      "p25": 1,
+      "min": 1,
+      "passes_0_5": true
+    },
+    {
+      "missing_percent": 10,
+      "p25": 1,
+      "min": 0,
+      "passes_0_5": true
+    },
+    {
+      "missing_percent": 20,
+      "p25": 1,
+      "min": 0,
+      "passes_0_5": true
+    },
+    {
+      "missing_percent": 25,
+      "p25": 0.75,
+      "min": 0,
+      "passes_0_5": true
+    },
+    {
+      "missing_percent": 30,
+      "p25": 0,
+      "min": 0,
+      "passes_0_5": false
+    }
+  ],
+  "cylinder": {
+    "radius_mm": 30,
+    "length_mm": 120,
+    "tolerance_mm": 0.1,
+    "approx_chord_mm": 4.898979485566356,
+    "exact_chord_mm": 4.894895300208167,
+    "sag_at_approx_chord_mm": 0.10016722454789218,
+    "circumference_segments": 39,
+    "directional": [
+      {
+        "angle_from_circumferential_deg": 0,
+        "normal_curvature_per_mm": 0.03333333333333333,
+        "approx_max_edge_mm": 4.898979485566356
+      },
+      {
+        "angle_from_circumferential_deg": 30,
+        "normal_curvature_per_mm": 0.025000000000000005,
+        "approx_max_edge_mm": 5.65685424949238
+      },
+      {
+        "angle_from_circumferential_deg": 60,
+        "normal_curvature_per_mm": 0.008333333333333337,
+        "approx_max_edge_mm": 9.797958971132712
+      },
+      {
+        "angle_from_circumferential_deg": 90,
+        "normal_curvature_per_mm": 0,
+        "approx_max_edge_mm": null
+      }
+    ]
+  },
+  "rings": [
+    {
+      "rows": 1,
+      "quads": 39,
+      "radial_sag_mm": 0.09728075597369878
+    },
+    {
+      "rows": 25,
+      "quads": 975,
+      "radial_sag_mm": 0.09728075597369878
+    }
+  ]
+}

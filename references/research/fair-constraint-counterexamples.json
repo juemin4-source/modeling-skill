@@ -1,0 +1,101 @@
+{
+  "description": "Independent formula-level counterexamples to selected upstream update rules, not execution of retopo_fair.optimize; projector example is a synthetic callable, not Blender SurfaceProjector.",
+  "spacing": [
+    {
+      "x": 1,
+      "left": 1,
+      "right": 3,
+      "ungraded_energy": 1.206948960812582,
+      "graded_relative_energy": 0,
+      "proposed_spacing_move": 0
+    },
+    {
+      "x": 2,
+      "left": 2,
+      "right": 2,
+      "ungraded_energy": 0,
+      "graded_relative_energy": 1.206948960812582,
+      "proposed_spacing_move": -1
+    }
+  ],
+  "feature": {
+    "segment": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "projected_surface_point": [
+      0.7071067811865476,
+      0.7071067811865476
+    ],
+    "after_feature_snap": [
+      0.5,
+      0.5
+    ],
+    "target_distance_before": 2.220446049250313e-16,
+    "target_distance_after": 0.2928932188134524
+  },
+  "pinned": {
+    "input": [
+      0.00001,
+      1,
+      0
+    ],
+    "sym_axis": 0,
+    "sym_value": 0,
+    "sym_eps": 0.0001,
+    "pinned": true,
+    "output": [
+      0,
+      1,
+      0
+    ],
+    "delta": 0.00001
+  },
+  "orientation": {
+    "original": {
+      "face_normal": [
+        0,
+        0,
+        1
+      ],
+      "min": 1,
+      "target_normal_dot": 1
+    },
+    "reversed": {
+      "face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "min": 1,
+      "target_normal_dot": -1
+    }
+  },
+  "maxMove": {
+    "h": 1,
+    "max_move": 0.25,
+    "initial": [
+      0,
+      0,
+      0
+    ],
+    "proposal": [
+      0.25,
+      0,
+      0
+    ],
+    "projector_result": [
+      0.25,
+      0,
+      2
+    ],
+    "final_displacement": 2.0155644370746373,
+    "proposal_displacement": 0.25
+  }
+}
