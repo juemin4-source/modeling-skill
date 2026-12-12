@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.15 — 2026-12-12
+- 阅读 S19 Modeling Grip Ridges 六步骤及原图；新增 E034、T037。
+- 独立构造曲面凹槽平铺单元、三单元未焊接及焊接网格，检查边邻接、接口位置与连通性。未进行 Blender Array/Subsurf 或通用曲面自交测试。
+
 ## v0.1.14 — 2026-12-12
 - 阅读 S18 Creating a Chamfered Circle 六步骤及原图；新增 E033、T036。
 - 独立构造六边柱到24边圆环的拱形接口及支撑对照，运行三级 Catmull–Clark 检查；不是原图角部 Bevel/N-gon 的精确复刻。
