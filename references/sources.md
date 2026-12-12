@@ -30,9 +30,10 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S24 | [How to retopologize 3D scans into low poly game assets](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/retopologize-3d-scans.html) / [Sketchfab 原址](https://sketchfab.com/blogs/community/retopologise-3d-scans-low-poly-game-assets/) | 节选直接读取，完整正文经搜索索引取得主要段落；直接访问失败，原图未检查；独立采样实验已运行 |
 | S25 | [Modeling a Human Hand](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-hand.html) | 正文与四张图已读；F01 对照及独立弯管采样实验已运行；真实手部网格与蒙皮未测 |
 | S26 | [Modeling a Human Foot](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/human-foot.html) | 正文、主环带及最终拓扑原图已读；解剖及极点图未取得；抽象极点区域对照已运行；真实足部未测 |
+| S27 | [Modeling with Animation in Mind](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/modeling-for-animation.html) | 正文、分支环带图及弯曲 GIF 检索静帧已读；其他四图及完整 GIF 未核验；解析单面对照已运行，真实蒙皮待测 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
-下一篇（按当前专题选定）：[Modeling with Animation in Mind](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/modeling-for-animation.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+首轮阅读完成：原站 master 根目录排除首页与404的27篇文章均已纳入 S01–S27。下一阶段建议审查已读图像缺口、模式复建与实际 Blender 验证计划；未声称附属页面、站外引用或全部图像均已覆盖。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
 作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
 
