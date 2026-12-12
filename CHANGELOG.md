@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.17 — 2026-12-12
+- 阅读 S21 Creating Seamless Decal Meshes 正文及四张步骤图；新增 E036、T039。
+- 独立构造分层贴附网格、粗采样形变及边缘贴合对照，测量边缘顶点与边内采样间隙，记录参考法线；未执行 Blender 修改器及渲染。
+
 ## v0.1.16 — 2026-12-12
 - 阅读 S20 Modeling a Thumb Screw top 五阶段原图；新增 E035、T038。
 - 独立构造规则圆柱、奇偶格菱形圆柱、Poke 与隆起四种状态，检查连接、边界、面方向及顶点位移。未执行实际 Blender Un-Subdivide、Crease 或 Subsurf。
