@@ -8,9 +8,10 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S02 | [Dealing with Mesh Artifacts](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/artifacts.html) | 正文已读 |
 | S03 | [Moving and Manipulating Edge Poles](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/manipulating-edge-poles.html) | 正文已读 |
 | S04 | [Optimal Edge Loop Reduction Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/loop-reduction.html) | 正文、两张原图已读 |
+| S05 | [Redirecting Edge Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/redirecting-edge-flows.html) | 正文及四阶段原图已读；二维连通性复建已检查 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
-下一篇：[Redirecting Edge Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/redirecting-edge-flows.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+下一篇：[Creating Curved Corner Edge Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/creating-curved-corner-edge-flows.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
 作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
 
