@@ -15,9 +15,10 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S09 | [Modeling a T-joint Pipe](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/modeling-a-t-joint-pipe.html) | 正文与过程图已读；独立分支控制网格已检查 |
 | S10 | [Adding holes to a flat surface](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/adding-holes-to-a-flat-surface.html) | 正文与两组过程图已读；独立二维样例已检查 |
 | S11 | [Cutting Circular Holes in Curved Surfaces](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/circular-holes-curved-surfaces.html) | 正文五步及过程图已读；解析投影样例已检查 |
+| S12 | [Cutting Custom Shapes](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/cutting-custom-shapes.html) | 正文六步及原图已读；独立凹形开孔样例已检查 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
-下一篇：[Cutting Custom Shapes](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/cutting-custom-shapes.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+下一篇：[Square Panel Lines](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/square-panel-lines.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
 作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
 
