@@ -15,8 +15,8 @@ description: Plan, construct, inspect, and revise polygonal 3D models in Blender
 6. 先定位错误类别（形体、连接关系、点位、细分/法线、装配或变形），再局部修改。对比前后结果；若退化则撤回或重做。
 
 ## 按需查阅
-- [principles.md](references/principles.md)：E001–E032 通用经验及适用条件。
-- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角及局部斜面切割模式、边界条件与验证要求。
+- [principles.md](references/principles.md)：E001–E033 通用经验及适用条件。
+- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角、局部斜面切割及多边形到圆形过渡模式、边界条件与验证要求。
 - [diagnostics.md](references/diagnostics.md)：症状到原因的诊断路径。
 - [field-notes.md](references/field-notes.md)：角色建模实践案例；不是普适人体规范。
 - [sources.md](references/sources.md)：已读来源、验证状态与维护记录。

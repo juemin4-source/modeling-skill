@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.14 — 2026-12-12
+- 阅读 S18 Creating a Chamfered Circle 六步骤及原图；新增 E033、T036。
+- 独立构造六边柱到24边圆环的拱形接口及支撑对照，运行三级 Catmull–Clark 检查；不是原图角部 Bevel/N-gon 的精确复刻。
+
 ## v0.1.13 — 2026-12-12
 - 阅读 S17 Creating Chamfered Cuts on Corners 五步骤及原图；新增 E032、T035。
 - 独立构造局部斜切的基础/肩部支撑四边面条带与各自未切对照，运行三级 Catmull–Clark 及对应点偏移检查；非原图端部混合面重拓扑的精确复刻。

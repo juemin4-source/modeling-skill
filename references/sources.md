@@ -21,9 +21,10 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S15 | [Modeling Bevel Width Transitions](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/bevel-width-transitions.html) | 正文三方法与三张图已读；独立控制网格及宽度函数已检查 |
 | S16 | [Sub-D Corner Types](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/sub-d-corner-types.html) | 正文与四种对照图已读；独立同拓扑支撑距离实验已运行 |
 | S17 | [Creating Chamfered Cuts on Corners](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/creating-chamfered-cuts.html) | 正文五步骤及原图已读；独立等数条带三级细分实验已运行 |
+| S18 | [Creating a Chamfered Circle](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/creating-chamfered-circle.html) | 正文六步骤及原图已读；独立拱形接口与细分对照已运行 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
-下一篇：[Creating a Chamfered Circle](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/creating-chamfered-circle.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+下一篇：[Modeling Grip Ridges](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/modeling-grip-ridges.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
 作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
 
