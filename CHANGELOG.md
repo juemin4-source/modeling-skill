@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.16 — 2026-12-12
+- 阅读 S20 Modeling a Thumb Screw top 五阶段原图；新增 E035、T038。
+- 独立构造规则圆柱、奇偶格菱形圆柱、Poke 与隆起四种状态，检查连接、边界、面方向及顶点位移。未执行实际 Blender Un-Subdivide、Crease 或 Subsurf。
+
 ## v0.1.15 — 2026-12-12
 - 阅读 S19 Modeling Grip Ridges 六步骤及原图；新增 E034、T037。
 - 独立构造曲面凹槽平铺单元、三单元未焊接及焊接网格，检查边邻接、接口位置与连通性。未进行 Blender Array/Subsurf 或通用曲面自交测试。
