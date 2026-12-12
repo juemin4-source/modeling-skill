@@ -1,6 +1,6 @@
 # modeling-skill
 
-持续积累的 AI 建模专业经验 Skill。当前 v0.1.18，已研究 Topology Guides 前二十二篇（按本项目阅读顺序），含 37 条经验、40 个候选拓扑模式及角色建模实践摘要。尚未执行 Blender 对照测试。
+持续积累的 AI 建模专业经验 Skill。当前 v0.1.19，已研究 Topology Guides 前二十三篇（按本项目阅读顺序），含 38 条经验、41 个候选拓扑模式及角色建模实践摘要。尚未执行 Blender 对照测试。
 
 ## 使用
 将整个 `modeling-skill` 目录放入目标 Codex 项目的 `.agents/skills/` 目录（或安装到当前 Codex 支持的个人 Skill 目录），按需调用 `$modeling-skill`。实际加载方式以当前客户端为准。

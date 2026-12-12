@@ -26,9 +26,10 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S20 | [Modeling a Thumb Screw top](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/spiral-quads-and.html) | 正文及五阶段原图已读；独立奇偶格和 Poke 隆起网格已检查 |
 | S21 | [Creating Seamless Decal Meshes](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/decals.html) | 正文及四步骤图已读；独立贴附网格间隙采样已运行 |
 | S22 | [Another Short Tutorial](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/another-short-tutorial.html) | 正文及四阶段原图已读；独立高度场细分实验已运行 |
+| S23 | [Modeling a Revolver Cylinder](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/classic-shape.html) | 正文与五阶段原图已读；仅提取通用曲面映射，独立装饰带检查已运行 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 
-下一篇：[Modeling a Revolver Cylinder](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/classic-shape.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+下一篇：[How to retopologize 3D scans into low poly game assets](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/retopologize-3d-scans.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
 作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
 
