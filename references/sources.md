@@ -1,0 +1,18 @@
+# 来源与阅读进度
+
+Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅读依据，先前查得树提交 dc139c3f49dd17ed06c6e62f6bfc1d8bf3431427。
+
+| ID | 来源 | 阅读状态 |
+|---|---|---|
+| S01 | [6 tips for Subdivision Modeling](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/6-tips-for-subdivision-modeling.html) | 正文已读 |
+| S02 | [Dealing with Mesh Artifacts](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/artifacts.html) | 正文已读 |
+| S03 | [Moving and Manipulating Edge Poles](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/manipulating-edge-poles.html) | 正文已读 |
+| S04 | [Optimal Edge Loop Reduction Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/loop-reduction.html) | 正文、两张原图已读 |
+| F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
+
+下一篇：[Redirecting Edge Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/redirecting-edge-flows.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
+
+作者 About 页面声明站点开源 MIT，但仓库许可证文件为 THEME_LICENSE，文章与图像再分发授权范围尚待核实。本项目仅保存独立归纳和原始链接，不复制文章或图片，不上传内部原始资产。
+
+## 维护约定
+每次阅读或实践以独立提交记录：来源、原理、适用条件、反例、验证状态。保持经验 ID 稳定；修订记录原因而非无声覆盖。标记来源经验、实践记录、数学推导、未验证假设及实际复验，不混淆。SKILL.md 仅保留可复用的执行流程与索引，详细案例按需加载。
