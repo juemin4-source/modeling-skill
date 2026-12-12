@@ -10,6 +10,7 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | S04 | [Optimal Edge Loop Reduction Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/loop-reduction.html) | 正文、两张原图已读 |
 | F01 | 实际角色建模工作笔记（原始记录不公开） | 全文已读；引用的模型及截图未取得 |
 | F02 | 风格化发束：六款本地模型观察与单个宽刘海试片（去标识摘要） | [截面对照](hair-clumps.md)已做三处水平切片和三视角灰模检查；非独立复验，未测整头与动画 |
+| F03 | F02 同一宽发束的曲线与连体网格对照（去标识摘要） | [连体分叉](hair-branching.md)：四视图及静态几何检查，尚未装配或试动 |
 
 下一篇：[Redirecting Edge Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/redirecting-edge-flows.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 

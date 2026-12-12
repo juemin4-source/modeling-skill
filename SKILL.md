@@ -20,6 +20,7 @@ description: Plan, construct, inspect, and revise polygonal 3D models in Blender
 - [diagnostics.md](references/diagnostics.md)：症状到原因的诊断路径。
 - [field-notes.md](references/field-notes.md)：角色建模实践案例；不是普适人体规范。
 - [hair-clumps.md](references/hair-clumps.md)：F02 风格化发束的局部参考选择、曲线截面对照与装配排查。
+- [hair-branching.md](references/hair-branching.md)：F03 曲线起形后何时转网格、连续分叉与交叉检查。
 - [sources.md](references/sources.md)：已读来源、验证状态与维护记录。
 
 ## 知识使用纪律
