@@ -12,6 +12,7 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | F02 | 风格化发束：六款本地模型观察与单个宽刘海试片（去标识摘要） | [截面对照](hair-clumps.md)已做三处水平切片和三视角灰模检查；非独立复验，未测整头与动画 |
 | F03 | F02 同一宽发束的曲线与连体网格对照（去标识摘要） | [连体分叉](hair-branching.md)：四视图及静态几何检查，尚未装配或试动 |
 | F03a | F03 参考件原始三角面复查（去标识摘要） | [分层与共边](hair-branching.md)：已比较索引、同位边与四道切片；无法反推作者工序 |
+| F03b | F03a 分尖侧局部描摹（非独立复验） | [沿边列还原控制笼](hair-branching.md)：同源约束，四视图、几何与尖端收缩对照 |
 
 下一篇：[Redirecting Edge Flows](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/redirecting-edge-flows.html)。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
 
