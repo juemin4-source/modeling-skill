@@ -37,6 +37,7 @@ Topology Guides — Johnson Martin。以仓库 master 分支原始 HTML 为阅�
 | F03 | F02 同一宽发束的曲线与连体网格对照（去标识摘要） | [连体分叉](hair-branching.md)：四视图及静态几何检查，尚未装配或试动 |
 | F03a | F03 参考件原始三角面复查（去标识摘要） | [分层与共边](hair-branching.md)：已比较索引、同位边与四道切片；无法反推作者工序 |
 | F03b | F03a 分尖侧局部描摹（非独立复验） | [沿边列还原控制笼](hair-branching.md)：同源约束，四视图、几何与尖端收缩对照 |
+| F03c | 本地长卷发导出网格（去标识摘要） | [换层与分尖](hair-branching.md)：侧背隔离、原索引共边、开放边界及局部加密切片；仅静态观察 |
 | F04 | 原创前发局部造型实验（去标识摘要） | [发束软感诊断](hair-branching.md)：同机位递进对照，非独立复验 |
 
 首轮阅读完成：原站 master 根目录排除首页与404的27篇文章均已纳入 S01–S27。第一阶段知识架构审查见 [phase-1-audit.md](phase-1-audit.md)，后续按验证队列推进；未声称附属页面、站外引用或全部图像均已覆盖。总档案见 [archive](https://github.com/TopologyGuides/topologyguides.github.io/blob/master/archive/index.html)。
