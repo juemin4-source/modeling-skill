@@ -1,0 +1,85 @@
+{
+  "runtime": "JS isolate, exact core and test functions; CLI not run",
+  "tests": [
+    {
+      "name": "quad",
+      "expected": "basic_checks_pass",
+      "status": "basic_checks_pass"
+    },
+    {
+      "name": "negative",
+      "expected": "invalid_face",
+      "status": "invalid_input"
+    },
+    {
+      "name": "float",
+      "expected": "invalid_face",
+      "status": "invalid_input"
+    },
+    {
+      "name": "outofrange",
+      "expected": "invalid_face",
+      "status": "invalid_input"
+    },
+    {
+      "name": "nan",
+      "expected": "invalid_vertex",
+      "status": "invalid_input"
+    },
+    {
+      "name": "repeated",
+      "expected": "repeated_face_vertex",
+      "status": "invalid_input"
+    },
+    {
+      "name": "duplicate",
+      "expected": "duplicate_face",
+      "status": "findings_require_review"
+    },
+    {
+      "name": "zeroedge",
+      "expected": "zero_length_edge",
+      "status": "findings_require_review"
+    },
+    {
+      "name": "bowtie",
+      "expected": "zero_newell_area",
+      "status": "findings_require_review"
+    },
+    {
+      "name": "empty",
+      "expected": "empty_surface",
+      "status": "invalid_input"
+    },
+    {
+      "name": "loose",
+      "expected": "vertices_without_faces",
+      "status": "basic_checks_pass"
+    },
+    {
+      "name": "splitfan",
+      "expected": "invalid_vertex_link",
+      "status": "findings_require_review"
+    },
+    {
+      "name": "winding",
+      "expected": "inconsistent_winding",
+      "status": "findings_require_review"
+    },
+    {
+      "name": "nonmanifold",
+      "expected": "nonmanifold_edge",
+      "status": "findings_require_review"
+    },
+    {
+      "name": "two_components",
+      "expected": "multiple_surface_components",
+      "status": "basic_checks_pass"
+    },
+    {
+      "name": "cube",
+      "expected": "basic_checks_pass",
+      "status": "basic_checks_pass"
+    }
+  ]
+}

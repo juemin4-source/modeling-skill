@@ -1,40 +1,44 @@
 ---
 name: modeling-skill
-description: Plan, construct, inspect, and revise polygonal 3D models in Blender or equivalent tools, especially subdivision surfaces, character topology, edge flow, and editable game assets. Use for modeling, retopology, reference analysis, mesh diagnosis, and review.
+description: Construct, modify, retopologize, diagnose and validate editable polygonal 3D models, especially game characters, stylized anatomy, hard-surface assets, subdivision meshes, edge flow, and rig-ready geometry. Use for actual mesh modeling, topology planning, local repairs, model review, reference-based proportions and deformation preparation in Blender or equivalent tools.
 ---
-# 建模专业经验 Skill
+# 专业多边形建模
 
-目标：以专业造型和生产判断指导几何构造，而不是追求表面完成度或单一拓扑指标。根据任务选择必要参考，不要机械地执行全部规则。
+用实际建模与验证推进任务，不止提供教程。优先实现目标形体、功能与交付约束；拓扑是手段。使用当前环境已有的 Blender、MCP、脚本或其他建模工具，不假设工具存在。未执行的操作和测试不得报告为完成。
 
-## 知识加载与决策优先级
-先查 [knowledge-map.md](references/knowledge-map.md) 按任务选择经验、连接模式、构造策略或实验。需求及冻结接口为硬约束；形体、功能和下游验收优先于边流、面数等手段。已有网格先只读诊断，分别报告可测事实、条件风险、意图待确认和证据缺失。没有明确的输入/输出接口与验证证据，不得把候选试件当成生产模板；修改需保存前版本、范围与验收证据。见 [phase-1-audit.md](references/phase-1-audit.md)。
+## 任务路由（只加载所需内容）
 
-## 执行流程
-1. 明确目标资产、风格、参考、使用距离、动画需求、交付格式和现有约束；未知条件标记为假设。
-2. 先建立低复杂度体块、截面和剪影。用同尺度正交视图及斜视检查；整体不成立时不进入细节。已有模型先保护正确部分、接口、点序、权重与形态键。
-3. 根据造型、曲率、变形需求规划部件、主要边流及密度过渡。不要为全四边面、均匀点距或减少极点而牺牲形体。
-4. 选择最低合理复杂度的构造方式；在交付允许时保留非破坏性结构。局部特征不应无故改变主体控制网格。
-5. 检查实际几何与视觉结果：底模线框、细分后灰模、必要的高反差反射、多视图；涉及动画则增加变形测试。未执行的检查不能标记为通过。
-6. 先定位错误类别（形体、连接关系、点位、细分/法线、装配或变形），再局部修改。对比前后结果；若退化则撤回或重做。
+先选择当前任务模式，可切换；小修改不必写全套任务书。执行步骤见 [workflows.md](references/workflows.md)，按需查询 [knowledge-map.md](references/knowledge-map.md)。
 
-## 已有高模 / 扫描 / AI 生模的重拓扑
-保留源网格、材质及 UV；先声明静态或变形用途、目标三角面预算及需要保护的特征，再决定自动重网格、人工语义布线或混合方法。自动结果须检查边流、边界和形体误差；重建 UV 后按需要从源网格烘焙纹理，检查投射、接缝与目标引擎。不要把全四边面或低面数当作交付通过。见 S24 / T042。
+| 模式 | 首选参考 |
+|---|---|
+| 从零构造、参考比例、部件 | [workflows.md](references/workflows.md) 的 BUILD；[principles.md](references/principles.md)；角色另读 [field-notes.md](references/field-notes.md) |
+| 局部修改与修复 | MODIFY；[diagnostics.md](references/diagnostics.md)；对应局部模式 |
+| 重拓扑 | RETOPO；[topology-patterns.md](references/topology-patterns.md) T042 及必要边流模式 |
+| 只读诊断 | REVIEW；[diagnostics.md](references/diagnostics.md)；运行基础检查器 |
+| 动画准备 | DEFORM；[principles.md](references/principles.md) E040–E047；[field-notes.md](references/field-notes.md) |
 
-## 手部与其他有分支的变形部件
-先观察中立及目标姿态参考，标记腕口、指节、指根、掌背及拇指主环线，再定接口边数；先建立可确认的环带与易连接区域，暂留虎口、指蹼等难点，等边流和边界明确再接。保留掌部体积与错落指根，手背与掌面按不同变形任务规划。按关节外侧拉伸与内侧压缩分配几何；局部支撑与贯穿环线分别比较。冻结点序前验证典型姿态、指蹼牵拉、权重及独立甲片跟随；未试弯不得标记动画就绪。见 S25 / T043 / F01。
+构造遇到减线、极点、孔、分支、封口、支撑等问题时，按 knowledge-map 的任务索引只读 [topology-patterns.md](references/topology-patterns.md) 中相应编号。T001–T045 是知识候选和实验，不是已验收生成器。研究文档仅在明确需要推导、扩展算法或解释限制时加载，参见 [research-index.md](references/research-index.md)。
 
-## 足部与高密度分支向低密度接口过渡
-先确定踝骨、脚跟、足弓、足背、前掌及趾根的目标体积和姿态，再建主环带和局部分支；踝口边数服从腿部接口（16/24 为原作者经验起点）。把趾部减线分布到相对平缓且低变形的过渡区，避免将极点机械集中在趾根、踝关节或骨性凸起；保护贯通主线。脚尖上翘、踮脚、踝屈伸及接地姿态另验。见 S26 / T044 / F01。
+## 每次实际工作的最小循环
 
-## 面向动画的建模与验收
-建模前声明运动范围、关键姿态、骨骼轴/肌肉牵引方向和刚性保护区；主边流尽量匹配实际主要变形方向。将极点及复杂面转移到实际低风险区，分支根部的变形过渡环带延伸至稳定母面，密度服从目标形体、运动及预算。对关键姿态检查面非共面性、实际三角化、法向、剪影、体积、拉伸、折叠、自交及权重；三角面共面不意味着变形良好。不要以静态 T-Pose 或全四边面判定动画就绪。见 S27 / T045。
+1. 确定目标、参考、风格、用途、范围、不可修改项与交付阶段。先检查当前工程、工具能力、对象和真实数据。未知项记为假设；若不影响安全和成果，直接推进。只读评审不修改原件。
+2. 建模从形体开始：先比例、剪影、体块、截面和部件关系；已有模型先定位症状与原因，保护正确区域、原始资产、点序、权重、形态键、UV、材质和接口。需要破坏性变更时另建候选副本。
+3. 先规划跨区主线与共享接口，再填补局部；按实际曲率、剪影、动作和编辑需要分配面数。尽量使用可解释的构造、共享顶点和有序边界。不要为四边面率、均匀密度、固定环数或少极点牺牲造型。不能兼容的边界先重新规划，不暗中改接口。
+4. 实际执行建模/修改；保存可恢复候选，不覆盖用户原始资产。每轮只改变必要区域。优先用已有工具，必要时编写可复跑脚本；观察结果再调整，不只是叙述计划。
+5. 实际验收：基础控制网的几何、线框、多角度灰模；需要时细分、三角化、贴合、装配、UV、目标引擎、实际姿态。先硬约束后质量偏好。报告未测项；不以全四边面、单一分数或截图代替验收。失败定位是形体、连接、点位、求值还是约束问题，再选择修复。
+6. 交付当前文件/对象、实际改动、可定位的证据、剩余风险与未验证项。多阶段任务用 [assets/modeling-brief.md](assets/modeling-brief.md) 保存简明状态，恢复工作先读该项目状态，不要求简单任务填表。
 
-## 按需查阅
-- [principles.md](references/principles.md)：E001–E047 通用经验及适用条件。
-- [topology-patterns.md](references/topology-patterns.md)：减线、边流转向、曲线转角、封口、分支连接、开孔、面板支撑、倒角、变宽过渡、凹凸转角、局部斜面切割、多边形到圆形过渡、重复单元、菱形滚花、独立贴附网格、渐隐凸脊、周期曲面映射、特征约束重拓扑及手部局部变形区及足部减线布置及动态面扭曲对照模式、边界条件与验证要求。
-- [diagnostics.md](references/diagnostics.md)：症状到原因的诊断路径。
-- [field-notes.md](references/field-notes.md)：角色建模实践案例；不是普适人体规范。
-- [sources.md](references/sources.md)：已读来源、验证状态与维护记录。
+## 可执行工具
 
-## 知识使用纪律
-来源经验不是无条件命令；实践记录不是独立复验；研究假设不能作为已验证结论。优先保持形体、参考约束和下游可用性。实际测试与来源意见冲突时记录冲突，不静默覆盖。不得虚构截图、测量或测试结果。
+路径以本 Skill 根目录为准。Node.js 可用时：
+- `node scripts/mesh_check.js --selftest`：基础检查器自检。
+- `node scripts/mesh_check.js mesh.json`：只读 JSON 网格检查；格式为 vertices（有限三维坐标）、faces（有序零基整数索引）、可选 edges。标准输出 JSON；错误退出码 1，输入/读取错误退出码 2。报告基本通过不等于生产通过。
+- Blender 环境可使用 `blender -b work.blend --python-exit-code 1 --python scripts/export_blender_mesh.py -- --object Body --output mesh.json --stage base`，换成实际路径及对象名称。evaluated 阶段使用 --stage evaluated；不得把两个阶段的点号混用。导出脚本尚未在 Blender 验收；先在工作副本试用，或用现有可靠接口导出同格式。
+- Node 或 Blender 不存在时，使用已有可信检查工具；没有实际网格就明确仅能视觉或理论评审。不得伪造数据。
+
+检查器只覆盖严格索引、基本连接、面绕序、顶点链接、零长度边、Newell 零面积、边界、组件、价数等。开口、多个部件和非四边面需要依据意图判断，不默认修复。全局自交、形体误差、真正的细分、变形及属性未覆盖。详细范围见 [tooling.md](references/tooling.md)。
+
+## 不可跳过的专业判断
+
+人体语义不等于固定拓扑：先看实际形体和动作，再决定闭环、开放弧、贯通带或无需独立线。极点避开实际高风险区域而非机械禁用；边界接口必须按真实有序索引核对。静态通过不等于动画就绪。重拓扑与从零造型区分；不要把贴合旧表面当作所有任务的目标。将可测事实、条件风险、意图待确认和缺失证据分开。所有参考结论保留适用条件与验证级别。

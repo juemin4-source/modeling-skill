@@ -1,17 +1,18 @@
 # modeling-skill
 
-持续积累的 AI 建模专业经验 Skill。当前 v0.2.1，已研究 Topology Guides 全部二十七篇根目录文章（按本项目阅读顺序），另已开始 S28 四边面补片论文研究；含 47 条经验、45 个候选拓扑模式及角色建模实践摘要。尚未执行 Blender 对照测试。
+v0.3.0 — 可执行 Skill 初版：从零构造、局部修改、重拓扑、只读诊断、动画准备。47条经验、45个候选模式及独立研究保留；不是完整自动建模引擎。
 
-## 阶段审查
-[知识地图与调用契约](references/knowledge-map.md) · [第一阶段审查及验证队列](references/phase-1-audit.md)。本版本是知识架构审查，不是已验证的生产模板库或诊断器。可用 `python scripts/audit_indices.py` 检查遗留 JSON 索引（不代表网格合法性）。
+## 安装与调用
+在目标 Codex 工程根目录执行（新安装，不覆盖已有目录）：
+```
+git clone https://github.com/juemin4-source/modeling-skill.git .agents/skills/modeling-skill
+```
+使用 `$modeling-skill`，例如“按参考图建立角色素体，先做低模比例和截面，再检查实际几何”。已有安装可在该仓库内 git pull；先确认本地改动。其他支持 Agent Skills 的客户端将整个目录放在其技能发现路径。安装需要客户端本地操作，本项目未在用户客户端验证加载。
 
-[拓扑模式扩展研究队列](references/topology-expansion.md)：补片、极点编辑、组合布局及新资料入口；不计入已登记的 T 编号。
+[Skill 入口](SKILL.md) · [工作模式](references/workflows.md) · [工具](references/tooling.md) · [研究索引](references/research-index.md)
 
-## 使用
-将整个 `modeling-skill` 目录放入目标 Codex 项目的 `.agents/skills/` 目录（或安装到当前 Codex 支持的个人 Skill 目录），按需调用 `$modeling-skill`。实际加载方式以当前客户端为准。
-
-## 人类学习
-本仓库也可作为建模入门的原理参考；按 sources.md 的阅读顺序结合图解、候选模板与实际练习学习。它不是完整的软件操作课程。
-
-## 维护
-按 references/sources.md 的约定，每篇资料或实践单独提交。公开仓库仅保存独立归纳、来源链接与去标识化的技术经验；不保存第三方原始图片、原始项目资产或私有完整日志。
+```
+node scripts/mesh_check.js --selftest
+node scripts/mesh_check.js mesh.json
+```
+内置16例核心检查在JS运行环境通过，Node CLI与Blender导出未实测；真实资产和完整自动建模未验证。研究资料、模式候选、生产验收分开管理。公开仓库不包含用户私有模型与日志。上游开源项目仍只是研究参考，未引入其生产代码。
